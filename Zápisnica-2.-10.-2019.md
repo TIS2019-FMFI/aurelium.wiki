@@ -1,8 +1,14 @@
+**1. Zápisnica**
+
+**Dátum a čas:** 2. 10. 2019 - 10:00
+
 **Miesto:** Odborárska 21
 
-**Stretnutie s pánom Ing. Vargom**
+**Stretnutie s pánom Ing. Vargom** - _Výber a špecifikácia projektu_ - Rozpoznávanie žmurkacích gést
 
-**Výber a špecifikácia projektu** - Rozpoznávanie žmurkacích gést
+***
+
+**Požiadavky:**
 
 Technické špecifikácie
 * Open CV, Python
