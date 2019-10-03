@@ -1,1 +1,2 @@
-Welcome to the aurelium wiki!
+**Zápisnice:**
+* [Zápisnica 2. 10. 2019 stretnutie s Ing. Vargom](https://github.com/TIS2019-FMFI/aurelium/wiki/Zápisnica-2.-10.-2019---stretnutie-s-Ing.-Vargom)
