@@ -1,5 +1,7 @@
 **Miesto:** Odborárska 21
+
 **Stretnutie s pánom Ing. Vargom**
+
 **Výber a špecifikácia projektu** - Rozpoznávanie žmurkacích gést
 
 Technické špecifikácie
