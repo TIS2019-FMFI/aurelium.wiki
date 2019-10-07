@@ -6,7 +6,7 @@
 
 **Zúčastnení:** 
 
-Miroslav Baluch
+Miroslav Baluch - baluch9@uniba.sk
 
 Matej Dráb - matejdrab1@gmail.com
 
