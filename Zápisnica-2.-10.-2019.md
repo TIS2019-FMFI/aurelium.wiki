@@ -6,13 +6,13 @@
 
 **Zúčastnení:** 
 
-Ivana Nemsilajová
-
-Martina Veselá - matavesela@gmail.com
+Miroslav Baluch
 
 Matej Dráb
 
-Miroslav Baluch
+Ivana Nemsilajová
+
+Martina Veselá - matavesela@gmail.com
 
 **Stretnutie s pánom Ing. Vargom** - _Výber a špecifikácia projektu_ - Rozpoznávanie žmurkacích gést
 
