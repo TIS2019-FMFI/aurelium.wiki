@@ -10,7 +10,7 @@ Miroslav Baluch
 
 Matej Dráb - matejdrab1@gmail.com
 
-Ivana Nemsilajová
+Ivana Nemsilajová - ivana.nemsilajova@gmail.com
 
 Martina Veselá - matavesela@gmail.com
 
