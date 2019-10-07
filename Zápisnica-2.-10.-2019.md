@@ -4,6 +4,16 @@
 
 **Miesto:** Odborárska 21
 
+**Zúčastnení:** 
+
+Ivana Nemsilajová
+
+Martina Veselá - matavesela@gmail.com
+
+Matej Dráb
+
+Miroslav Baluch
+
 **Stretnutie s pánom Ing. Vargom** - _Výber a špecifikácia projektu_ - Rozpoznávanie žmurkacích gést
 
 ***
