@@ -1,11 +1,11 @@
-**Zápisnica 8.10.**
+**3. Zápisnica**
 
-**Dátum a čas:** 8.10. 11:30
+**Dátum a čas:** 8. 10. 2019 - 11:30
 
 **Zúčastnení:** Miroslav Baluch, Matej Dráb, Ivana Nemsilajová, Martina Veselá
 
 **Skupinové stretnutie**
-* ukážka rozoznávanie tváre knižnicou OpenCV
+* ukážka rozoznávania tváre knižnicou OpenCV
 * otestovanie na druhom počítači, kvôli kvalite obrazu
 * doplnenie kódu o rozpoznávanie očí
 * začiatok práce na Katalógu požiadaviek
