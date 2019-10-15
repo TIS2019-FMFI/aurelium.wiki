@@ -1,5 +1,3 @@
-**2. Zápisnica**
-
 **Dátum a čas:** 3. 10. 2019 - 12:00
 
 **Miesto:** FT Lab
