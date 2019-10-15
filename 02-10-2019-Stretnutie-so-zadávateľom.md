@@ -1,5 +1,3 @@
-**1. Zápisnica**
-
 **Dátum a čas:** 2. 10. 2019 - 10:00
 
 **Miesto:** Odborárska 21
