@@ -2,7 +2,7 @@
 
 **Dátum a čas:** 19. 11. 2019 - 11:30
 
-**Zúčastnení:** Matej Dráb, Miroslav Baluch, Ivana Nemsilajová, Martina Veselá**
+**Zúčastnení:** Matej Dráb, Miroslav Baluch, Ivana Nemsilajová, Martina Veselá*
 
 **Pokrok od posledného stretnutia:**
 * UI mockup odsúhlasený zadávateľom
