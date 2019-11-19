@@ -1,4 +1,4 @@
-**7. stretnutie developerov
+**7. stretnutie developerov**
 
 **Dátum a čas:** 19. 11. 2019 - 10:40
 
