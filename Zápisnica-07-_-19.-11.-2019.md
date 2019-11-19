@@ -5,6 +5,7 @@
 **Zúčastnení:** Miroslav Baluch, Ivana Nemsilajová, Martina Veselá*
 
 **Pokrok od posledného stretnutia:**
+* UI mockup odsúhlasený zadávateľom
 
 **Program stretnutia:**
 
