@@ -10,5 +10,5 @@
 **Program stretnutia:**
 
 **Práca do budúceho stretnutia:**
-Matej - oddeliť funkciu očí na jednotlivé oči/pridať kalibráciu (či to funguje správne ako má, že keď zavrieme práve oko tak napíše pravé a nie ľavé)
+* Matej - oddeliť funkciu očí na jednotlivé oči/pridať kalibráciu (či to funguje správne ako má, že keď zavrieme práve oko tak napíše pravé a nie ľavé)
 * Martina, Ivana, Miro - doladenie návrhu
