@@ -1,4 +1,4 @@
-**7. stretnutie developerov**
+**8. stretnutie developerov**
 
 **Dátum a čas:** 03. 12. 2019 - 11:30
 
