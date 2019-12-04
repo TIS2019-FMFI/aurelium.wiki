@@ -10,6 +10,7 @@
 * dopisovanie návrhu - všetci
 * popis funkcií - Miroslav
 * kalibrácia - Miroslav
+* testovacie scenáre - všetci
 
 **Program stretnutia:**
 * inštalácia potrebných knižníc
