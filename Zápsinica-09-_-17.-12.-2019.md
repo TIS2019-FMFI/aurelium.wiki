@@ -2,7 +2,7 @@
 
 **Dátum a čas:** 17. 12. 2019 - 13:30
 
-**Zúčastnení:** Miroslav Baluch, Matej Dráb, Ivana Nemsilajová
+**Zúčastnení:** Miroslav Baluch, Matej Dráb, Ivana Nemsilajová, Martina Veselá
 
 **Pokrok od posledného stretnutia:**
 * Zlepšenie kalibrácie - Miroslav
@@ -11,7 +11,7 @@
 * Dokončenie návrhu a testovacích scenárov - Martina
 
 **Program stretnutia:**
-* Veselé vianoce
+* Veselé Vianoce
 
 **Práca do budúcna:**
 * Dokončenie projektu
